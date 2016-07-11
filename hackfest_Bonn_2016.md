@@ -6,7 +6,7 @@ This page aims to list topic to discuss at the Bonn Hackfest. Fell free to list 
 * Documentation structuration: how-to improve the structure of the doc to allow more feature in the long terme
  * Supported Format Data chapter
 * What need to be add in the documentation: some part are probably too obvious to describe it in the doc, how can we describe the limit between something to describe or not?
-* Index: we definitively improve this
+* Index: we should definitively improve this
 * Screenshot and Github preview
 * getting_started vs gui vs other part, see https://github.com/qgis/QGIS-Documentation/pull/1185#issuecomment-231676701
 * Training manuals: who is(are) in charge and (how) is it really up to date (seen few PRs)?
