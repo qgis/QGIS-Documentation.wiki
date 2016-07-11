@@ -2,6 +2,8 @@
 
 This page aims to list topic to discuss at the Bonn Hackfest. Fell free to list anything you want to discuss.
 
+## Topics
+
 * Add description at the file header for each chapter. For instance:  getting_started chapter aims to show a quick and simple how-to to add a simple layer and make some change.
 * Documentation structuration: how-to improve the structure of the doc to allow more feature in the long terme
  * Supported Format Data chapter
@@ -12,3 +14,10 @@ This page aims to list topic to discuss at the Bonn Hackfest. Fell free to list 
 * Training manuals: who is(are) in charge and (how) is it really up to date (seen few PRs)?
   * Same for Python cookbook
 * The "A Gentle Introduction in GIS" document: future of a somehow outdated (at least for QGIS screenshots) doc? Relation with Training manual?
+
+## People
+
+Please, add yourselve below.
+
+* Yves Jacolin
+* 
