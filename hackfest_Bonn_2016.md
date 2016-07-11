@@ -14,10 +14,12 @@ This page aims to list topic to discuss at the Bonn Hackfest. Fell free to list 
 * Training manuals: who is(are) in charge and (how) is it really up to date (seen few PRs)?
   * Same for Python cookbook
 * The "A Gentle Introduction in GIS" document: future of a somehow outdated (at least for QGIS screenshots) doc? Relation with Training manual?
+* Move the Install instructions to doc or website? (see https://github.com/qgis/QGIS-Website/pull/343)
+
 
 ## People
 
 Please, add yourselve below.
 
 * Yves Jacolin
-* 
+* Harrissou Sant-anna
