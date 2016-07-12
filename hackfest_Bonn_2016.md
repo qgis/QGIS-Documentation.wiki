@@ -16,6 +16,7 @@ This page aims to list topic to discuss at the Bonn Hackfest. Fell free to list 
 * The "A Gentle Introduction in GIS" document: future of a somehow outdated (at least for QGIS screenshots) doc? Relation with Training manual?
 * Move the Install instructions to doc or website? (see https://github.com/qgis/QGIS-Website/pull/343)
 * do you think it is a good way to add a number in the reference for figure? (see https://github.com/qgis/QGIS-Documentation/pull/1191)
+* Move picture files in a subdir of the chapter (see https://github.com/qgis/QGIS-Documentation/issues/793#issuecomment-231805559)
 
 ## People
 
