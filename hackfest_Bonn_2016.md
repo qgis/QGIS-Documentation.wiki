@@ -17,10 +17,12 @@ This page aims to list topic to discuss at the Bonn Hackfest. Fell free to list 
 * Move the Install instructions to doc or website? (see https://github.com/qgis/QGIS-Website/pull/343)
 * do you think it is a good way to add a number in the reference for figure? (see https://github.com/qgis/QGIS-Documentation/pull/1191)
 * Move picture files in a subdir of the chapter (see https://github.com/qgis/QGIS-Documentation/issues/793#issuecomment-231805559)
+* What is the best way to add hyperlink of doc page in website page (and vice-versa)? see the last paragraph of http://qgis.org/en/site/getinvolved/document.html#becoming-a-documenter. The documentation guidelines hyperlink send to *testing* doc but it should rather be a translatable one (2.14) but moreover, it should not be static nor untranslated, meaning that if 2.16 doc is available it should point to that one (to have the most up to date guidelines) and in hungarian if the website was in hungarian
+The other direction example is http://docs.qgis.org/2.8/fr/docs/user_manual/preamble/whats_new.html which then sends you to a changelog in english (should be same thing for 2.14)
 
 ## People
 
-Please, add yourselve below.
+Please, add yourself below.
 
 * Yves Jacolin
 * Harrissou Sant-anna
