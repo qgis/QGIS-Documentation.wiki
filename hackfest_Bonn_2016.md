@@ -7,6 +7,7 @@ This page aims to list topic to discuss at the Bonn Hackfest. Fell free to list 
 * Add description at the file header for each chapter. For instance:  getting_started chapter aims to show a quick and simple how-to to add a simple layer and make some change.
 * Documentation structuration: how-to improve the structure of the doc to allow more feature in the long terme
  * Supported Format Data chapter
+ * How could there be a relation between documentation and Context help in the application (see http://hub.qgis.org/issues/9483)
 * What need to be add in the documentation: some part are probably too obvious to describe it in the doc, how can we describe the limit between something to describe or not?
 * Index: we should definitively improve this
 * Screenshot and Github preview
