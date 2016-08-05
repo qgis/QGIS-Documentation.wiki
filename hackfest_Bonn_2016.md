@@ -29,3 +29,4 @@ Please, add yourself below.
 
 * Yves Jacolin
 * Harrissou Sant-anna
+* Alexandre Neto
