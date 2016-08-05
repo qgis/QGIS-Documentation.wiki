@@ -9,7 +9,7 @@ This page aims to list topic to discuss at the Bonn Hackfest. Fell free to list 
  * Supported Format Data chapter
  * How could there be a relation between documentation and Context help in the application (see http://hub.qgis.org/issues/9483)
 * What need to be add in the documentation: some part are probably too obvious to describe it in the doc, how can we describe the limit between something to describe or not?
-* Index: we should definitively improve this
+* Index: we should definitively improve this. See hidden page: http://docs.qgis.org/testing/en/genindex.html
 * Screenshot and Github preview
 * getting_started vs gui vs other part, see https://github.com/qgis/QGIS-Documentation/pull/1185#issuecomment-231676701
 * Training manuals: who is(are) in charge and (how) is it really up to date (seen few PRs)?
