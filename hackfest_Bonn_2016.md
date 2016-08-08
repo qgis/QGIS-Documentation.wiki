@@ -1,27 +1,46 @@
 # Bonn Hackfest 2016
 
-This page aims to list topic to discuss at the Bonn Hackfest. Fell free to list anything you want to discuss.
+This page aims to list topic to discuss at the Bonn Hackfest. Feel free to list anything you want to discuss.
 
 ## Topics
 
-* Add description at the file header for each chapter. For instance:  getting_started chapter aims to show a quick and simple how-to to add a simple layer and make some change.
-* Documentation structuration: how-to improve the structure of the doc to allow more feature in the long terme
- * Supported Format Data chapter
- * How could there be a relation between documentation and Context help in the application (see http://hub.qgis.org/issues/9483)
-* What need to be add in the documentation: some part are probably too obvious to describe it in the doc, how can we describe the limit between something to describe or not?
-* Index: we should definitively improve this. See:
+### Structure the documentation
+
+How to improve the structure of the doc to allow more features in the long term?
+
+* What needs to be added in the documentation: some parts are probably too obvious to describe it in the doc, how can we describe the limit between something to describe or not?
+* getting_started vs gui vs other part, see https://github.com/qgis/QGIS-Documentation/pull/1185#issuecomment-231676701: what do we put in some (generic) title?
+
+ solution(?) --> Add description at the file header for each chapter: For instance, getting_started chapter aims to show a quick and simple how-to to add a simple layer and make some change.
+* Reorganising the [Supported Format Data](http://docs.qgis.org/testing/en/docs/user_manual/working_with_vector/supported_data.html) chapter:
+ 
+ * describing each dabatase dialog is a bit redundant. Better summarize the dialog description in a single place and add notes about particular situations? This will also help format that are currently not really described (such as MSSQL)
+ * Find a better place to the http://docs.qgis.org/testing/en/docs/user_manual/working_with_vector/supported_data.html#vector-layers-crossing-180-degrees-longitude section
+* Could there be a relation between documentation and Context help in the application (see http://hub.qgis.org/issues/9483) and how? Does it make sense? what are the impacts on the current structuration?
+
+
+### Improve documentation writing and reading
+
+* Improving the use of Index. See:
   * hidden page: http://docs.qgis.org/testing/en/genindex.html
   * Doc: http://www.sphinx-doc.org/en/stable/markup/misc.html#index-generating-markup
-* Screenshot and Github preview
-* getting_started vs gui vs other part, see https://github.com/qgis/QGIS-Documentation/pull/1185#issuecomment-231676701
+  * preference between the use of `:index:` and `.. index::`?
+* Screenshot and Github preview: Move picture files in a subdir of the chapter (see https://github.com/qgis/QGIS-Documentation/issues/793#issuecomment-231805559)?
+* TOC and GitHub preview: would be nice to get back TOC in GitHub preview without having them in PDF files (see https://github.com/qgis/QGIS-Documentation/issues/1155)
+* Expandable TOC in doc panel: having first level sections exposed in the left panel of the doc when a page of a chapter is being read could be useful
 * Training manuals: who is(are) in charge and (how) is it really up to date (seen few PRs)?
-  * Same for Python cookbook
+* Same questions for Python cookbook
 * The "A Gentle Introduction in GIS" document: future of a somehow outdated (at least for QGIS screenshots) doc? Relation with Training manual?
 * Move the Install instructions to doc or website? (see https://github.com/qgis/QGIS-Website/pull/343)
-* do you think it is a good way to add a number in the reference for figure? (see https://github.com/qgis/QGIS-Documentation/pull/1191)
-* Move picture files in a subdir of the chapter (see https://github.com/qgis/QGIS-Documentation/issues/793#issuecomment-231805559)
-* What is the best way to add hyperlink of doc page in website page (and vice-versa)? see the last paragraph of http://qgis.org/en/site/getinvolved/document.html#becoming-a-documenter. The documentation guidelines hyperlink send to *testing* doc but it should rather be a translatable one (2.14) but moreover, it should not be static nor untranslated, meaning that if 2.16 doc is available it should point to that one (to have the most up to date guidelines) and in hungarian if the website was in hungarian
-The other direction example is http://docs.qgis.org/2.8/fr/docs/user_manual/preamble/whats_new.html which then sends you to a changelog in english (should be same thing for 2.14)
+* Do you think adding a number in the reference for figure is a good step? Update is a bit painful (see https://github.com/qgis/QGIS-Documentation/pull/1191)
+* Fixing Translation build: an automatic report of build errors/warnings?
+* More ideas to improve the doc guidelines and attract more (long term) contributors
+
+### Linking doc and website pages
+
+What is the best way to add hyperlink of doc page in website page (and vice-versa)? see the last paragraph of http://qgis.org/en/site/getinvolved/document.html#becoming-a-documenter. The documentation guidelines hyperlink send to *testing* doc but it should rather be a translatable one (2.14) but moreover, it should not be static nor untranslated, meaning that if 2.16 doc is available it should point to that one (to have the most up to date guidelines) and in hungarian if the website was in hungarian
+The other direction example is http://docs.qgis.org/2.14/fr/docs/user_manual/preamble/whats_new.html which then sends you to a changelog in english, while one would expect something still in french (given it's still a QGIS page)
+
 
 ## People
 
