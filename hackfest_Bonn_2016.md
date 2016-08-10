@@ -33,8 +33,17 @@ How to improve the structure of the doc to allow more features in the long term?
 * The "A Gentle Introduction in GIS" document: future of a somehow outdated (at least for QGIS screenshots) doc? Relation with Training manual?
 * Move the Install instructions to doc or website? (see https://github.com/qgis/QGIS-Website/pull/343)
 * Do you think adding a number in the reference for figure is a good step? Update is a bit painful (see https://github.com/qgis/QGIS-Documentation/pull/1191)
-* Fixing Translation build: an automatic report of build errors/warnings?
-* More ideas to improve the doc guidelines and attract more (long term) contributors
+
+### Empowering Contributors
+
+* Translated Doc and Website often fail to build due to errors in translation. This situation doesn't benefit to the readers (and thus the QGIS Project) given that people are offered older work and translators are puzzled to not find their work available. Fixing those build errors can be very time-consuming and the current process to do it (build the doc from source --> note the errors --> find them in Transifex --> fix them --> Rebuild to ensure everything is ok) is not within anyone's reach. But this can't be done by few people (for all languages). Translators can be associated with fixing those errors by:
+ * learning how to do translations: need a way to ensure everyone has read at least http://docs.qgis.org/2.14/en/docs/documentation_guidelines/do_translations.html#summary-rules-for-translation (or the whole page) --> Is there a way to have a link on our Transifex page?
+ * providing them a page (on qgis.org? accessible through a link from the date of last build at the bottom of the index page) where build errors can be automatically reported. Translator will then only need to fix the text in Transifex and then wait for next build time.
+* Position about direct commits to branches, without PR: some committers directly push their changes to the doc without using a pull-request. While this could not be a problem and may be done for simple/obvious minor changes, this has some problems when done on a consequent range of texts:
+ * no review from others: risk of typo error, incomplete description, not the best place...
+ * risk of breaking silently the build
+ * A PR is also a way to aknowledge the others what is put in the doc (I often learn QGIS from the PR - I think i'm not the only one)
+* More ideas to improve the doc guidelines and attract more (long term) contributors: add a FAQ to help people to go through the twists-and-turns of git.
 
 ### Linking doc and website pages
 
