@@ -42,8 +42,8 @@ How to improve the structure of the doc to allow more features in the long term?
 * Position about direct commits to branches, without PR: some committers directly push their changes to the doc without using a pull-request. While this could not be a problem and may be done for simple/obvious minor changes, this has some problems when done on a consequent range of texts:
  * no review from others: risk of typo error, incomplete description, not the best place...
  * risk of breaking silently the build
- * A PR is also a way to aknowledge the others what is put in the doc (I often learn QGIS from the PR - I think i'm not the only one)
-* More ideas to improve the doc guidelines and attract more (long term) contributors: add a FAQ to help people to go through the twists-and-turns of git.
+ * A PR is also a way to inform the others about what is put in the doc (I often learn QGIS from the PR - I think i'm not the only one)
+* More ideas to improve the doc guidelines and attract more (long term) contributors: add a FAQ to help people go through the twists-and-turns of git.
 
 ### Linking doc and website pages
 
