@@ -4,6 +4,6 @@ If you're planning to contribute to the docs - either by updating/editing the En
 
 **The Training Manual is currently being ported to QGIS 2.16 in the master branch of the QGIS-Documentation repository**.
 
-## Hackfest
+**Table of content**
 
-* [[hackfest_Bonn_2016]]
+* [Hackfest](Hackfest)
