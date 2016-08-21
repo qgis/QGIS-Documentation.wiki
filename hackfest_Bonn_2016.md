@@ -8,10 +8,12 @@ This page aims to list topic to discuss at the Bonn Hackfest. Feel free to list 
 
 How to improve the structure of the doc to allow more features in the long term?
 
-* What needs to be added in the documentation: some parts are probably too obvious to describe it in the doc, how can we describe the limit between something to describe or not?
+* [Later] What needs to be added in the documentation: some parts are probably too obvious to describe it in the doc, how can we describe the limit between something to describe or not?
 * getting_started vs gui vs other part, see https://github.com/qgis/QGIS-Documentation/pull/1185#issuecomment-231676701: what do we put in some (generic) title?
-
- solution(?) --> Add description at the file header for each chapter: For instance, getting_started chapter aims to show a quick and simple how-to to add a simple layer and make some change.
+  * guidelines: Add description at the file header for each chapter: For instance, getting_started chapter  aims to show a quick and simple how-to to add a simple layer and make some change.
+  * GUI: only the interface of the default QGIS
+  * getting start: a short introduction to add a vector and raster layer and identify one feature
+  * general tools: tools that are not linked specifically to vector, raster, of a specific chapter
 * Reorganising the [Supported Format Data](http://docs.qgis.org/testing/en/docs/user_manual/working_with_vector/supported_data.html) chapter:
  
  * describing each dabatase dialog is a bit redundant. Better summarize the dialog description in a single place and add notes about particular situations? This will also help format that are currently not really described (such as MSSQL)
