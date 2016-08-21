@@ -23,7 +23,7 @@ How to improve the structure of the doc to allow more features in the long term?
 
 ### Improve documentation writing and reading
 
-* Improving the use of Index. See:
+* [Later] Improving the use of Index. See:
   * hidden page: http://docs.qgis.org/testing/en/genindex.html
   * Doc: http://www.sphinx-doc.org/en/stable/markup/misc.html#index-generating-markup
   * preference between the use of `:index:` and `.. index::`?
