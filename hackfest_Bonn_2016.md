@@ -33,6 +33,7 @@ How to improve the structure of the doc to allow more features in the long term?
 * TOC and GitHub preview: would be nice to get back TOC in GitHub preview without having them in PDF files (see https://github.com/qgis/QGIS-Documentation/issues/1155)
   * YJN: +0
 * Expandable TOC in doc panel: having first level sections exposed in the left panel of the doc when a page of a chapter is being read could be useful
+  * YJN: +1
 * Training manuals: who is(are) in charge and (how) is it really up to date (seen few PRs)?
 * Same questions for Python cookbook
 * The "A Gentle Introduction in GIS" document: future of a somehow outdated (at least for QGIS screenshots) doc? Relation with Training manual?
