@@ -1,3 +1,5 @@
+/!\ **Deprecated**
+
 _Work has started on porting the Training Manual to QGIS 2.0 - please read [here](https://github.com/qgis/QGIS-Documentation/wiki/Training-Manual-v2.0) for more info_
 
 If you're planning to contribute to the docs by updating/editing the English documentation or training manual, or by adding translations, please follow this workflow so that we do not have any overlapping work (and thank you sincerely for contributing!):
