@@ -17,7 +17,7 @@ How to improve the structure of the doc to allow more features in the long term?
 * Reorganising the [Supported Format Data](http://docs.qgis.org/testing/en/docs/user_manual/working_with_vector/supported_data.html) chapter:
  * describing each dabatase dialog is a bit redundant. Better summarize the dialog description in a single place and add notes about particular situations? This will also help format that are currently not really described (such as MSSQL)
  * Find a better place to the http://docs.qgis.org/testing/en/docs/user_manual/working_with_vector/supported_data.html#vector-layers-crossing-180-degrees-longitude section
- * YJN: +1
+ * YJN: +1, see discussion here https://github.com/qgis/QGIS-Documentation/issues/1088
 * Could there be a relation between documentation and Context help in the application (see http://hub.qgis.org/issues/9483) and how? Does it make sense? what are the impacts on the current structuration?
 
 
