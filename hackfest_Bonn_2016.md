@@ -85,7 +85,7 @@ see https://github.com/qgis/QGIS-Documentation/issues/793#issuecomment-231805559
 
 ### TOC and GitHub preview
 
-**Topic:**
+**Topic:**""
 
 Would be nice to get back TOC in GitHub preview without having them in PDF files (see https://github.com/qgis/QGIS-Documentation/issues/1155)
 
@@ -129,6 +129,7 @@ see https://github.com/qgis/QGIS-Website/pull/343
 Update is a bit painful (see https://github.com/qgis/QGIS-Documentation/pull/1191)
 
 **Decision:**
+* YJN: :+1:
 
 ## Empowering Contributors
 
