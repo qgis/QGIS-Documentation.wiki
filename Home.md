@@ -5,7 +5,7 @@ If you're planning to contribute to the docs - either by updating/editing the En
 **Table of content**
 
 * [Hackfest](Hackfest)
-* ['Building QGIS 3.*'](Building QGIS 3)
+* [Building QGIS 3.*](Building_QGIS_3)
 
 ## Current tasks
 
