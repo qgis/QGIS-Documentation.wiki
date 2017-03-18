@@ -68,33 +68,21 @@ With
 The script will issue message that will look something like this:
 
 ```c
-The qmake executable is /home/mj10777/000_links/apps_local/libQt571/bin/qmake.
-Qt is built as a shared library.
-SIP 4.19.1 is being used.
-The sip executable is /usr/bin/sip.
-These PyQt5 modules will be built: QtCore, QtGui, QtHelp, QtMultimedia,
-QtMultimediaWidgets, QtNetwork, QtOpenGL, QtPrintSupport, QtQml, QtQuick,
-QtSql, QtSvg, QtTest, QtWebKit, QtWebKitWidgets, QtWidgets, QtXml,
-QtXmlPatterns, QtDesigner, QtDBus, _QOpenGLFunctions_2_0,
-_QOpenGLFunctions_2_1, _QOpenGLFunctions_4_1_Core, QtSensors, QtSerialPort,
-QtX11Extras, QtBluetooth, QtPositioning, QtQuickWidgets, QtWebSockets,
-QtWebChannel, QtLocation, QtNfc.
-The PyQt5 Python package will be installed in
-/home/mj10777/000_links/apps_local/libQt571/lib/python3.4/site-packages.
-PyQt5 is being built with generated docstrings.
-PyQt5 is being built with 'protected' redefined as 'public'.
-The Designer plugin will be installed in
-/home/mj10777/000_links/apps_local/libQt571/plugins/designer.
-The qmlscene plugin will be installed in
-/home/mj10777/000_links/apps_local/libQt571/plugins/PyQt5.
+Configuring QScintilla 2.10...
+QScintilla 2.10 is being used.
+The QScintilla .sip files will be installed in
+/home/mj10777/000_links/apps_local/libQt571/share/sip/PyQt5.
+QScintilla will be installed in
+/home/mj10777/000_links/apps_local/libQt571/lib/python3.4/site-packages/PyQt5.
+PyQt 5.8.1 is being used.
+Qt 5.7.1 is being used.
+sip 4.19.1 is being used.
+The sip executable is /home/mj10777/000_links/apps_local/libQt571/bin/sip.
+QScintilla is being built with 'protected' redefined as 'public'.
+The PEP 484 stubs will be installed in
+/home/mj10777/000_links/apps_local/libQt571/lib/python3.4/site-packages/PyQt5.
 The QScintilla API file will be installed in
 /home/mj10777/000_links/apps_local/libQt571/qsci/api/python.
-The PyQt5 .sip files will be installed in
-/home/mj10777/000_links/apps_local/libQt571/share/sip/PyQt5.
-pyuic5, pyrcc5 and pylupdate5 will be installed in
-/home/mj10777/gnu_source/qt_dev/PyQt5/PyQt5_gpl-5.8.1/indir=/home/mj10777/000_links/apps_local/libQt571/bin.
-The interpreter used by pyuic5 is
-/home/mj10777/000_links/apps_local/libQt571/bin/python3.
 ```
 
 ***
