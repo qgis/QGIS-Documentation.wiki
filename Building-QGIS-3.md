@@ -4,9 +4,10 @@ Building of QGIS 3.* versions
 
 ---
 
-**Table of content**
+**Topics**
+<a name="topics"/>
 
-Building QGIS 3.0 from scratch
+[Building QGIS 3.0 from scratch](Building-QGIS-3.0-from-scratch)
 * Building QT 5 from scratch
    * Building and correctly installing Qwt
    * Building QScintilla for PyQt5
