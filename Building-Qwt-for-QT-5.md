@@ -10,6 +10,8 @@
 
 [--> 'Configuration'](#configuration)
 
+[--> 'Build and install'](#build)
+
 [--> 'QGIS 3 ccmake parms'](#qgis_ccmake_parms)
 
 ---
@@ -69,6 +71,21 @@ To simplify the installation
 * I copied the files inside **qwt-6.1.3/lib**
   * to **libQt571/lib**
 
+***
+
+**Build and install**
+<a name="build"/>
+
+```c
+make
+```
+
+If this runs without error
+* **Note:** in this scenario **sudo** is not needed
+
+```c
+make install
+```
 
 ***
 
