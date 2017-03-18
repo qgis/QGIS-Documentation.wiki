@@ -40,6 +40,7 @@ Unpack the source from the archive.
 **Note:** pre-condition is that: **QT 5** has been installed and
 * that the the all important **qmake** is available
    * in my case in */home/mj10777/000_links/apps_local/libQt571/bin/qmake*
+* [that SIP has been installed](Building-SIP-for-QT-5)
 
 Enter the directory when the source-code was unpacked
 ```c
