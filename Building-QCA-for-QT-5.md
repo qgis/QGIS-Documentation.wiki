@@ -6,9 +6,20 @@
 
 [<-- 'Building QT 5 from scratch'](Building-QT-5-from-scratch#topics)
 
+[--> 'Download the source'](#download_source)
+
+[--> 'Configuration'](#configuration)
+
+[--> 'Build and install'](#build)
+
+[--> 'QGIS 3 ccmake parms'](#qgis_ccmake_parms)
+
 [--> 'QGIS 3 ccmake parms'](#qgis_ccmake_parms)
 
 ---
+
+**Download the source**
+<a name="download_source"/>
 
 The source code can be downloaded from this site
 * ['KDE UserBase Wiki - QCA'](https://userbase.kde.org/QCA)
@@ -29,6 +40,8 @@ add_compile_options(-std=c++11)
 ```
 
 ***
+**Configuration**
+<a name="configuration"/>
 
 ```c
 mkdir build_qt5
@@ -41,8 +54,16 @@ Since paths to present version of QT 5 was found, all of the QT 5 directories we
 
 I assume here that the QT **qmake** was found
 
+**Build and install**
+<a name="build"/>
+
 ```c
 make
+```
+If this runs without error
+* **Note:** in this scenario **sudo** is not needed
+
+```c
 make install
 ```
 
