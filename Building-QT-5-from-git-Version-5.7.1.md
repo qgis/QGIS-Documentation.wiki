@@ -6,75 +6,72 @@
 
 [<-- 'Building QT 5 from scratch'](Building-QT-5-from-scratch#topics)
 
+[--> 'Download the source'](#download_source)
+
+[--> 'Configuration'](#configuration)
+
 ---
 
 The original instructions can be found here:
 * ['Building Qt 5 from Git'](https://wiki.qt.io/Building_Qt_5_from_Git)
-* search for *Getting the source code*
-
-or with the wget command:
-* `wget http://download.kde.org/stable/qca/2.1.3/src/qca-2.1.3.tar.xz`
-
-
-***
-Unpack the source from the archive.
-
-**Note:** to avoid the following error:
-* #error Qt requires a C++11 compiler and yours does not seem to be that.
-
-add the following statement to the qca-2.1.3/CMakeLists.txt file
-```c
-add_compile_options(-std=c++11)
-```
+   * search for **Getting the source code**
 
 ***
 
-```c
-mkdir build_qt5
-cd build_qt5
-ccmake ..
-```
+**Download the source**
+<a name="download_source"/>
 
-Since paths to present version of QT 5 was found, all of the QT 5 directories were found
-* only install directory is needed
-
-I assume here that the QT **qmake** was found
+**Step 1**) create the directory where the QT 5 5.7.1 source should be stored:
 
 ```c
-make
-make install
+mkdir git_qt_5.7.1
+cd git_qt_5.7.1
 ```
 
-The compiled libraries and the include files where added to the desired given directories:
+**Step 2**) Clone the git repository:
+```c
+git clone git://code.qt.io/qt/qt5.git
+```
+
+You should now have a **qt5** directory
+```c
+cd qt5
+```
+
+**Step 3**) checkout the QT version needed (here 5.7.1)
+* with `git tag` you can list the available tags
 
 ```c
--- Installing: /home/mj10777/000_links/apps_local/libQt571/lib/libqca-qt5.so.2.1.3
--- Installing: /home/mj10777/000_links/apps_local/libQt571/lib/libqca-qt5.so.2
--- Installing: /home/mj10777/000_links/apps_local/libQt571/lib/libqca-qt5.so
-...
--- Installing: /home/mj10777/000_links/apps_local/libQt571/include/Qca-qt5/QtCrypto/qca.h
--- Installing: /home/mj10777/000_links/apps_local/libQt571/include/Qca-qt5/QtCrypto/qcaprovider.h
--- Installing: /home/mj10777/000_links/apps_local/libQt571/include/Qca-qt5/QtCrypto/QtCrypto
--- Installing: /home/mj10777/000_links/apps_local/libQt571/include/Qca-qt5/QtCrypto/qca_export.h
--- Installing: /home/mj10777/000_links/apps_local/libQt571/include/Qca-qt5/QtCrypto/qca_support.h
--- Installing: /home/mj10777/000_links/apps_local/libQt571/include/Qca-qt5/QtCrypto/qca_tools.h
--- Installing: /home/mj10777/000_links/apps_local/libQt571/include/Qca-qt5/QtCrypto/qca_core.h
--- Installing: /home/mj10777/000_links/apps_local/libQt571/include/Qca-qt5/QtCrypto/qca_textfilter.h
--- Installing: /home/mj10777/000_links/apps_local/libQt571/include/Qca-qt5/QtCrypto/qca_basic.h
--- Installing: /home/mj10777/000_links/apps_local/libQt571/include/Qca-qt5/QtCrypto/qca_publickey.h
--- Installing: /home/mj10777/000_links/apps_local/libQt571/include/Qca-qt5/QtCrypto/qca_cert.h
--- Installing: /home/mj10777/000_links/apps_local/libQt571/include/Qca-qt5/QtCrypto/qca_keystore.h
--- Installing: /home/mj10777/000_links/apps_local/libQt571/include/Qca-qt5/QtCrypto/qca_securelayer.h
--- Installing: /home/mj10777/000_links/apps_local/libQt571/include/Qca-qt5/QtCrypto/qca_securemessage.h
--- Installing: /home/mj10777/000_links/apps_local/libQt571/include/Qca-qt5/QtCrypto/qca_version.h
--- Installing: /home/mj10777/000_links/apps_local/libQt571/include/Qca-qt5/QtCrypto/qpipe.h
--- Installing: /home/mj10777/000_links/apps_local/libQt571/include/Qca-qt5/QtCrypto/qca_safetimer.h
+git tag | grep 5.7
+
+v5.7.0
+v5.7.0-alpha1
+v5.7.0-beta1
+v5.7.0-rc1
+v5.7.1
 ```
 
-For the QGIS3 Project, these values for the library and include directories must be properly set using **ccmake**:
+```c
+git checkout v5.7.1
+```
 
-* **QCA_INCLUDE_DIR** : /home/mj10777/000_links/apps_local/libQt571/include/Qca-qt5/QtCrypto
-* **QCA_LIBRARY** : /home/mj10777/000_links/apps_local/libQt571/lib/libqca-qt5.so
+**Step 4**) checkout the QT sub-modules for the checked out version (here 5.7.1)
+* this will take a while to complete
+
+```c
+git submodule update --init
+```
+
+At this point you should have all of the needed sub-modules needed for QT 5.7.1
+* including **QtWebKit**
+
+**Configuration**
+<a name="configuration"/>
+
+```c
+./configure -confirm-license -opensource -qt-libpng -qt-libjpeg -nomake examples -nomake tests -qt-pcre -prefix /home/mj10777/000_links/apps_local/libQt571  -release
+```
+
 
 ---
 2017-03-18: Mark Johnson, Berlin Germany
