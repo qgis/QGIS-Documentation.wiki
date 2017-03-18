@@ -10,6 +10,8 @@
 
 [--> 'Configuration'](#configuration)
 
+[--> 'Build and install'](#build)
+
 ---
 
 The original instructions can be found here:
@@ -63,6 +65,21 @@ git checkout v5.7.1
 
 ```c
 git submodule update --init
+
+Submodul 'qt3d' (git://code.qt.io/qt/qt3d.git) für Pfad 'qt3d' in die Konfiguration eingetragen.
+Submodul 'qtactiveqt' (git://code.qt.io/qt/qtactiveqt.git) für Pfad 'qtactiveqt' in die Konfiguration eingetragen.
+...
+Submodul 'qtwebkit' (git://code.qt.io/qt/qtwebkit.git) für Pfad 'qtwebkit' in die Konfiguration eingetragen.
+...
+Klone nach 'qtwebkit'...
+remote: Counting objects: 116473, done.
+remote: Compressing objects: 100% (32929/32929), done.
+remote: Total 116473 (delta 89508), reused 100941 (delta 82530)
+Empfange Objekte: 100% (116473/116473), 139.01 MiB | 2.50 MiB/s, Fertig.
+Löse Unterschiede auf: 100% (89508/89508), Fertig.
+Prüfe Konnektivität... Fertig.
+Submodul-Pfad: 'qtwebkit': 'b9ce7cfc7f14b96b0b573f56f792fb3a55ac60f9' ausgecheckt
+...
 ```
 
 At this point you should have all of the needed sub-modules needed for QT 5.7.1
@@ -71,12 +88,11 @@ At this point you should have all of the needed sub-modules needed for QT 5.7.1
 
 ***
 
-
 **Configuration**
 <a name="configuration"/>
 
 With
-* `./configure --help'  all of the available parameters can be listed, such as_
+**./configure --help**  all of the available parameters can be listed, such as:
 
 * **-confirm-license** [sparing the need to confirm the license]
 * **-opensource** [sparing the need to select the type of license]
@@ -92,6 +108,40 @@ With
 ./configure -confirm-license -opensource -qt-libpng -qt-libjpeg -nomake examples -nomake tests -qt-pcre -prefix /home/mj10777/000_links/apps_local/libQt571 -release
 ```
 
+This will take some time to complete, after-which a summery
+* and will start by building the all important **qmake**
+
+```c
+Creating qmake...
+.........................................................................................Done.
+```
+
+With a final report:
+* if nothing fails
+
+```c
+Qt is now configured for building. Just run 'make'.
+Once everything is built, you must run 'make install'.
+Qt will be installed into /home/mj10777/000_links/apps_local/libQt571
+```
+
+***
+
+**Build and install**
+<a name="build"/>
+
+```c
+make
+```
+
+And after a good 24 hours (on my 6 year old machine)
+* with no errors
+
+You can the install the results with:
+
+```c
+make install
+```
 
 ---
 2017-03-18: Mark Johnson, Berlin Germany
