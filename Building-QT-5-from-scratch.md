@@ -17,7 +17,7 @@
    * Building and correctly installing Qwt
    * Building QScintilla for PyQt5
    * Building PyQt5
-   * [Building QCA for QT 5](Building-QCA-for-QT-5)
+   * [Building QCA for QT 5 - Version 2.1.3](Building-QCA-for-QT-5)
 * QGIS3 ccmake
 
 ---
