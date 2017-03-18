@@ -41,9 +41,9 @@ Unpack the source from the archive.
 * that the the all important **qmake** is available
    * in my case in */home/mj10777/000_links/apps_local/libQt571/bin/qmake*
 
-Enter **Python** directory, inside the directory when the source-code was unpacked
+Enter **Qt4Qt5** directory, inside the directory when the source-code was unpacked
 ```c
-cd QScintilla_gpl-2.10/Python
+cd QScintilla_gpl-2.10/Qt4Qt5
 ```
 
 Inside this directory, you should find:
@@ -56,25 +56,45 @@ With
 * **--sip-incdir** [where the **sip** include files are stored]
 * **--qmake** [where the all important **qmake** is stored]
 * **--pyqt-sipdir** [where the created **sip** files are to be stored]
-* ** –-pyqt** [for which QT-Version is to be used (default: **PyQt4**]
+* **–-pyqt** [for which QT-Version is to be used (default: **PyQt4**]
    * **Note:** for me this parameter **fails** to work, the script returns the help-information
       * For **PyQt5**, I had to change the configure.py script (line 95) 
          * from **pyqt5_is_default = False** to **pyqt5_is_default = True**
 
 ```c
-/home/mj10777/000_links/apps_local/libQt571/bin/python3 configure.py  --destdir=/home/mj10777/000_links/apps_local/libQt571/lib/python3.4/site-packages/PyQt5 --sip-incdir=/home/mj10777/000_links/apps_local/libQt571/include/python3.4m  --qmake=/home/mj10777/000_links/apps_local/libQt571/bin/qmake --pyqt-sipdir=/home/mj10777/000_links/apps_local/libQt571/share/sip/PyQt5
+/home/mj10777/000_links/apps_local/libQt571/bin/python3 configure.py --destdir=/home/mj10777/000_links/apps_local/libQt571/lib/python3.4/site-packages/PyQt5 --sip-incdir=/home/mj10777/000_links/apps_local/libQt571/include/python3.4m  --qmake=/home/mj10777/000_links/apps_local/libQt571/bin/qmake --pyqt-sipdir=/home/mj10777/000_links/apps_local/libQt571/share/sip/PyQt5
 ```
 
-The default setting of qmake seems to generate a makefile that builds Qwt 
-* for the same environment where the version of qmake has been built for
-
-In this case it was installed here:
+The script will issue message that will look something like this:
 
 ```c
-/home/mj10777/000_links/apps_local/libQt571/qwt-6.1.3
-
-/home/mj10777/000_links/apps_local/libQt571/qwt-6.1.3/include
-/home/mj10777/000_links/apps_local/libQt571/qwt-6.1.3/lib
+The qmake executable is /home/mj10777/000_links/apps_local/libQt571/bin/qmake.
+Qt is built as a shared library.
+SIP 4.19.1 is being used.
+The sip executable is /usr/bin/sip.
+These PyQt5 modules will be built: QtCore, QtGui, QtHelp, QtMultimedia,
+QtMultimediaWidgets, QtNetwork, QtOpenGL, QtPrintSupport, QtQml, QtQuick,
+QtSql, QtSvg, QtTest, QtWebKit, QtWebKitWidgets, QtWidgets, QtXml,
+QtXmlPatterns, QtDesigner, QtDBus, _QOpenGLFunctions_2_0,
+_QOpenGLFunctions_2_1, _QOpenGLFunctions_4_1_Core, QtSensors, QtSerialPort,
+QtX11Extras, QtBluetooth, QtPositioning, QtQuickWidgets, QtWebSockets,
+QtWebChannel, QtLocation, QtNfc.
+The PyQt5 Python package will be installed in
+/home/mj10777/000_links/apps_local/libQt571/lib/python3.4/site-packages.
+PyQt5 is being built with generated docstrings.
+PyQt5 is being built with 'protected' redefined as 'public'.
+The Designer plugin will be installed in
+/home/mj10777/000_links/apps_local/libQt571/plugins/designer.
+The qmlscene plugin will be installed in
+/home/mj10777/000_links/apps_local/libQt571/plugins/PyQt5.
+The QScintilla API file will be installed in
+/home/mj10777/000_links/apps_local/libQt571/qsci/api/python.
+The PyQt5 .sip files will be installed in
+/home/mj10777/000_links/apps_local/libQt571/share/sip/PyQt5.
+pyuic5, pyrcc5 and pylupdate5 will be installed in
+/home/mj10777/gnu_source/qt_dev/PyQt5/PyQt5_gpl-5.8.1/indir=/home/mj10777/000_links/apps_local/libQt571/bin.
+The interpreter used by pyuic5 is
+/home/mj10777/000_links/apps_local/libQt571/bin/python3.
 ```
 
 ***
