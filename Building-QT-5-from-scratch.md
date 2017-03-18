@@ -15,7 +15,8 @@
 <a name="topics"/>
    * [Building QT 5 from git Version 5.7.1](Building-QT-5-from-git-Version-5.7.1)
    * Building and correctly installing Qwt
-   * Building QScintilla for PyQt5
+   * [Building Qwt - Version 6.1.3](Building-Qwt-for-QT-5)
+   * [Building QScintilla - Version 2.10](Building-QScintilla-for-QT-5)
    * Building PyQt5
    * [Building QCA for QT 5 - Version 2.1.3](Building-QCA-for-QT-5)
 * QGIS3 ccmake
