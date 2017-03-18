@@ -2,7 +2,7 @@
 
 [<-- Main 'Table of content'](Home#table_of_content)
  
-[<-- 'Building of QGIS 3.* versions'](Building_QGIS_3#topics)
+[<-- 'Building of QGIS 3.* versions'](Building-QGIS-3#topics)
 
 ---
 
