@@ -41,6 +41,7 @@ Unpack the source from the archive.
 * the building of:
    * [Building QScintilla - Version 2.10](Building-QScintilla-for-QT-5)
    * [Building PyQt5 - Version 5.8.1](Building-PyQt5-for-QT-5)
+* and may already be installed
 
 Enter the directory when the source-code was unpacked
 ```c
