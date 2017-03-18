@@ -17,7 +17,7 @@
 ---
 
 The original instructions can be found here:
-* ['QScintilla - a Port to Qt v4 and Qt v5 of Scintilla'](http://pyqt.sourceforge.net/Docs/QScintilla2/index.html)
+* ['Installing PyQt5'](http://pyqt.sourceforge.net/Docs/PyQt5/installation.html)
 
 ---
 
@@ -25,10 +25,10 @@ The original instructions can be found here:
 <a name="download_source"/>
 
 The source code can be downloaded from this site:
-* ['Sourceforge - PyQT'](https://sourceforge.net/projects/pyqt/files/QScintilla2/QScintilla-2.10/)
+* ['PyQt5 Download'](https://www.riverbankcomputing.com/software/pyqt/download5)
 
 or with the wget command:
-* `wget https://sourceforge.net/projects/pyqt/files/QScintilla2/QScintilla-2.10/QScintilla_gpl-2.10.tar.gz`
+* `wget https://sourceforge.net/projects/pyqt/files/PyQt5/PyQt-5.8.1/PyQt5_gpl-5.8.1.tar.gz`
 
 ***
 Unpack the source from the archive.
