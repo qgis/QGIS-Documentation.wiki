@@ -37,13 +37,14 @@ Unpack the source from the archive.
 **Configuration**
 <a name="configuration"/>
 
-**Note:** pre-condition is that: **QT 5** has been installed and
-* that the the all important **qmake** is available
-   * in my case in */home/mj10777/000_links/apps_local/libQt571/bin/qmake*
+**Notes:** this packege is a pre-condition for
+* the building of:
+   * [Building QScintilla - Version 2.10](Building-QScintilla-for-QT-5)
+   * [Building PyQt5 - Version 5.8.1](Building-PyQt5-for-QT-5)
 
 Enter the directory when the source-code was unpacked
 ```c
-cd PyQt5_gpl-5.8.1
+cd sip-4.19.1
 ```
 
 Inside this directory, you should find:
