@@ -51,6 +51,9 @@ v5.7.0-rc1
 v5.7.1
 ```
 
+Since we want version 5.7.1
+* the tag-name **v5.7.1** must be used
+
 ```c
 git checkout v5.7.1
 ```
@@ -65,11 +68,28 @@ git submodule update --init
 At this point you should have all of the needed sub-modules needed for QT 5.7.1
 * including **QtWebKit**
 
+
+***
+
+
 **Configuration**
 <a name="configuration"/>
 
+With
+* `./configure --help'  all of the available parameters can be listed, such as_
+
+* **-confirm-license** [sparing the need to confirm the license]
+* **-opensource** [sparing the need to select the type of license]
+* **-qt-libpng** [use internal **libpng**, which can avoid conflicts with any other versions]
+* **-qt-libjpeg** [use internal **libjpeg**, which can avoid conflicts with any other versions]
+* **-nomake examples** [do not build examples, when not needed]
+* **-nomake tests** [do not build tests, when not needed]
+* **-qt-pcre** [use the builtin pcre-library, whatever that may be]
+* **-prefix** [where the result should be installed, default: **/usr/local/Qt-5.7.1**]
+* **-release** [build the release version, when **debug** is not needed]
+
 ```c
-./configure -confirm-license -opensource -qt-libpng -qt-libjpeg -nomake examples -nomake tests -qt-pcre -prefix /home/mj10777/000_links/apps_local/libQt571  -release
+./configure -confirm-license -opensource -qt-libpng -qt-libjpeg -nomake examples -nomake tests -qt-pcre -prefix /home/mj10777/000_links/apps_local/libQt571 -release
 ```
 
 
