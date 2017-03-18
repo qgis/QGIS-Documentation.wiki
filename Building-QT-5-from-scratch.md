@@ -13,7 +13,7 @@
 
 **Topics**
 <a name="topics"/>
-
+   * [Building QT 5 from git Version 5.7.1](Building-QT-5-from-git- Version-5.7.1)
    * Building and correctly installing Qwt
    * Building QScintilla for PyQt5
    * Building PyQt5
