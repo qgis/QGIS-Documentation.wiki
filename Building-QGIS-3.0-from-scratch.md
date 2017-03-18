@@ -2,13 +2,13 @@
 
 [<-- Main 'Table of content'](Home#table_of_content)
  
-[<-- 'Building of QGIS 3.* versions'](Building_QGIS_3)
+[<-- 'Building of QGIS 3.* versions'](Building_QGIS_3#topics)
 
 ---
 
-**Table of content**
+**Topics**
+<a name="topics"/>
 
-Building QGIS 3.0 from scratch
 * Building QT 5 from scratch
    * Building and correctly installing Qwt
    * Building QScintilla for PyQt5
