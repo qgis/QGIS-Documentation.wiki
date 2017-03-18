@@ -85,7 +85,6 @@ Submodul-Pfad: 'qtwebkit': 'b9ce7cfc7f14b96b0b573f56f792fb3a55ac60f9' ausgecheck
 At this point you should have all of the needed sub-modules needed for QT 5.7.1
 * including **QtWebKit**
 
-
 ***
 
 **Configuration**
