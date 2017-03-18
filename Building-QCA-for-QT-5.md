@@ -81,7 +81,7 @@ The compiled libraries and the include files where added to the desired given di
 For the QGIS 3 Project, these values for the library and include directories must be properly set using **ccmake**:
 
 * **QCA_INCLUDE_DIR** : /home/mj10777/000_links/apps_local/libQt571/include/Qca-qt5/QtCrypto
-* **QCA_LIBRARY** : /home/mj10777/000_links/apps_local/libQt571/lib/libqca-qt5.so
+* **QCA_LIBRARY** : /home/mj10777/000_links/apps_local/libQt571/lib/**libqca-qt5.so**
 
 ---
 2017-03-18: Mark Johnson, Berlin Germany
