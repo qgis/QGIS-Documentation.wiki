@@ -138,6 +138,7 @@ And after a good 24 hours (on my 6 year old machine)
 * with no errors
 
 You can the install the results with:
+* **Note:** in this scenario **sudo** is not needed
 
 ```c
 make install
