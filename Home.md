@@ -6,7 +6,7 @@ If you're planning to contribute to the docs - either by updating/editing the En
 <a name="table_of_content"/>
 
 * [Hackfest](Hackfest)
-* [Building QGIS 3.*](Building_QGIS_3)
+* [Building QGIS 3.*](Building-QGIS-3)
 
 ## Current tasks
 <a name="current_tasks"/>
