@@ -41,9 +41,9 @@ Unpack the source from the archive.
 * that the the all important **qmake** is available
    * in my case in */home/mj10777/000_links/apps_local/libQt571/bin/qmake*
 
-Enter **Qt4Qt5** directory, inside the directory when the source-code was unpacked
+Enter **Python** directory, inside the directory when the source-code was unpacked
 ```c
-cd QScintilla_gpl-2.10/Qt4Qt5
+cd QScintilla_gpl-2.10/Python
 ```
 
 Inside this directory, you should find:
