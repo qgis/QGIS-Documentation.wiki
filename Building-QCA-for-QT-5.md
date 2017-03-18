@@ -6,6 +6,8 @@
 
 [<-- 'Building QT 5 from scratch'](Building-QT-5-from-scratch#topics)
 
+[--> 'QGIS 3 ccmake parms'](#qgis_ccmake_parms)
+
 ---
 
 The source code can be downloaded from this site
@@ -70,7 +72,13 @@ The compiled libraries and the include files where added to the desired given di
 -- Installing: /home/mj10777/000_links/apps_local/libQt571/include/Qca-qt5/QtCrypto/qca_safetimer.h
 ```
 
-For the QGIS3 Project, these values for the library and include directories must be properly set using **ccmake**:
+
+***
+
+**QGIS 3 ccmake parms**
+<a name="qgis_ccmake_parms"/>
+
+For the QGIS 3 Project, these values for the library and include directories must be properly set using **ccmake**:
 
 * **QCA_INCLUDE_DIR** : /home/mj10777/000_links/apps_local/libQt571/include/Qca-qt5/QtCrypto
 * **QCA_LIBRARY** : /home/mj10777/000_links/apps_local/libQt571/lib/libqca-qt5.so
