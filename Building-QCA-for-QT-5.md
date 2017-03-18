@@ -54,6 +54,7 @@ Since paths to present version of QT 5 was found, all of the QT 5 directories we
 
 I assume here that the QT **qmake** was found
 
+***
 **Build and install**
 <a name="build"/>
 
