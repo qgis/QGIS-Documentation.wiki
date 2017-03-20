@@ -17,6 +17,6 @@
 * [Building QGIS3 with ccmake](QGIS3-ccmake)
 
 ---
-2017-03-18: Mark Johnson, Berlin Germany
+2017-03-20: Mark Johnson, Berlin Germany
 
 ---
