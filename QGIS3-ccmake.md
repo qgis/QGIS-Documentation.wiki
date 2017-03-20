@@ -131,7 +131,7 @@ Adapt the entries to the correct values:
 
 ```c
  QCA_INCLUDE_DIR                 */home/mj10777/000_links/apps_local/libQt571/include/Qca-qt5/QtCrypto                                
- QCA_LIBRARY                     */home/mj10777/000_links/apps_local/libQt571/lib
+ QCA_LIBRARY                     */home/mj10777/000_links/apps_local/libQt571/lib/libqca-qt5.so
 ```
 
 Here I noticed that for `QScintilla` 
@@ -151,7 +151,48 @@ Here I noticed that for `QScintilla`
  QSCINTILLA_LIBRARY              */home/mj10777/000_links/apps_local/libQt571/lib/libqscintilla2_qt5.so
 ```
 
-Now press `c` again to continue the configuration:
+Now press `c` again to continue the configuration
+* now it complains that it cannot find **QWT_INCLUDE_DIR**, which was also install
+
+```c
+ QWT_INCLUDE_DIR                  /home/mj10777/000_links/apps_local/libQt571/qwt-6.1.3/include                                       
+ QWT_LIBRARY                      /home/mj10777/000_links/apps_local/libQt571/lib/libqwt.so
+```
+
+Now press `c` again to continue the configuration
+* now completes correctly and shows a new menue: **Press [g] to generate and exit**
+
+Before pressing `g`, check all the entries
+* that everything was correctly found
+   * i.e. no QT4 libraries etc.
+* `Press [t] to toggle advanced mode` will show you the complete list
+
+```c
+ WITH_ASTYLE                      OFF
+```
+Should be set to **ON**
+
+After any change, `c` must again be pressed
+***
+
+Press `g` again to **complete** the configuration
+* all of the needed make files, scripts will be created inside the build-directory
+
+Here I received 8 warnings that looked like this:
+```c
+ WARNING: Target "qgis_core" requests linking to directory "/home/mj10777/000_links/apps_local/libQt571/lib".  Targets may link only
+ to libraries.  CMake is dropping the item.
+```
+
+**Cause**: for **QWT_LIBRARY** and **QCA_LIBRARY*
+*  /home/mj10777/000_links/apps_local/libQt571/lib
+instead of:
+* /home/mj10777/000_links/apps_local/libQt571/lib/**libqwt.so**
+* /home/mj10777/000_links/apps_local/libQt571/lib/**libqca-qt5.so**
+
+```c
+```
+
 
 ***
 
