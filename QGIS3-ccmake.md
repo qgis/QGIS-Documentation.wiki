@@ -79,10 +79,6 @@ The `*` before the branch-name implies which branch has been checked-out (i.e. i
 ```c
 mkdir build_master
 cd build_master
-
-qmake -v
-QMake version 3.0
-Using Qt version 5.7.1 in /home/mj10777/000_links/apps_local/libQt571/lib
 ```
 
 **Tips**: before calling **ccmake**
