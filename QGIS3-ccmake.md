@@ -90,7 +90,7 @@ cd build_master
       * when I did this the first time, ccmake asked 13 times where each of the QT5 libraies were
          * this time all of the QT5 libraies were found
 * A simple way to see if **ccmake** will find your **intended** QT5 installation
-  ** is to call **qmake -v**
+  * is to call **qmake -v**
 
 ```c
 qmake -v
