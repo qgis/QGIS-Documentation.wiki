@@ -120,7 +120,7 @@ After pressing `e`
    * look for (in this case) for **QCA**
 
 ```c
- QCA_INCLUDE_DIR                 */usr/include/QtCrypto                                                                               
+ QCA_INCLUDE_DIR                 /usr/include/QtCrypto                                                                               
  QCA_LIBRARY                     *QCA_LIBRARY-NOTFOUND 
 ```
 
@@ -130,8 +130,8 @@ Here, ccmake, found the QT4 version of this library
 Adapt the entries to the correct values:
 
 ```c
- QCA_INCLUDE_DIR                 */home/mj10777/000_links/apps_local/libQt571/include/Qca-qt5/QtCrypto                                
- QCA_LIBRARY                     */home/mj10777/000_links/apps_local/libQt571/lib/libqca-qt5.so
+ QCA_INCLUDE_DIR                 /home/mj10777/000_links/apps_local/libQt571/include/Qca-qt5/QtCrypto                                
+ QCA_LIBRARY                     /home/mj10777/000_links/apps_local/libQt571/lib/libqca-qt5.so
 ```
 
 Here I noticed that for `QScintilla` 
@@ -139,16 +139,16 @@ Here I noticed that for `QScintilla`
    * but the QT 4 version of the library
 
 ```c
- QSCINTILLA_INCLUDE_DIR          */home/mj10777/000_links/apps_local/libQt571/include                                                 
- QSCINTILLA_LIBRARY              */usr/lib/x86_64-linux-gnu/libqscintilla2.so 
+ QSCINTILLA_INCLUDE_DIR          /home/mj10777/000_links/apps_local/libQt571/include                                                 
+ QSCINTILLA_LIBRARY              /usr/lib/x86_64-linux-gnu/libqscintilla2.so 
 ```
 
 **Warning:** never mix the QT 4 and QT 5
 * everything should be **QT 5**
 
 ```c
- QSCINTILLA_INCLUDE_DIR          */home/mj10777/000_links/apps_local/libQt571/include                                                 
- QSCINTILLA_LIBRARY              */home/mj10777/000_links/apps_local/libQt571/lib/libqscintilla2_qt5.so
+ QSCINTILLA_INCLUDE_DIR          /home/mj10777/000_links/apps_local/libQt571/include                                                 
+ QSCINTILLA_LIBRARY              /home/mj10777/000_links/apps_local/libQt571/lib/libqscintilla2_qt5.so
 ```
 
 Now press `c` again to continue the configuration
@@ -186,12 +186,13 @@ Here I received 8 warnings that looked like this:
 
 **Cause**: for **QWT_LIBRARY** and **QCA_LIBRARY*
 *  /home/mj10777/000_links/apps_local/libQt571/lib
+
 instead of:
 * /home/mj10777/000_links/apps_local/libQt571/lib/**libqwt.so**
 * /home/mj10777/000_links/apps_local/libQt571/lib/**libqca-qt5.so**
 
-```c
-```
+At some point, no more **errors** or **warnings** will occur
+* and ccmake will close
 
 
 ***
@@ -203,7 +204,7 @@ instead of:
 make
 ```
 
-And after a good 24 hours (on my 6 year old machine)
+At some point make will compleate
 * with no errors
 
 You can the install the results with:
