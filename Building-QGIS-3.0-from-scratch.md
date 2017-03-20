@@ -14,7 +14,7 @@
    * [Building QCA for QT 5 - Version 2.1.3](Building-QCA-for-QT-5)
    * [Building QScintilla - Version 2.10](Building-QScintilla-for-QT-5)
    * [Building PyQt5 - Version 5.8.1](Building-PyQt5-for-QT-5)
-* QGIS3 ccmake
+* [Building QGIS3 with ccmake](QGIS3-ccmake)
 
 ---
 2017-03-18: Mark Johnson, Berlin Germany
