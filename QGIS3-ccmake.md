@@ -12,6 +12,8 @@
 
 [--> 'Build and install'](#build)
 
+[--> 'Sample Script to set environment for ccmake'](#ccmake_paths)
+
 ---
 
 **Download the source**
@@ -86,8 +88,11 @@ Using Qt version 5.7.1 in /home/mj10777/000_links/apps_local/libQt571/lib
 **Tips**: before calling **ccmake**
 * to insure that ccmake can find everything you need, your environment must be properly set
    * this is especially true when you have irregular install paths
-   * setting **PATH**, **LD_LIBRARY_PATH** and **PYTHONHOME** properly and in the correct order is important 
-      * [Sample Script to set environment for ccmake](ccmake_paths)
+   * setting **PATH**, **LD_LIBRARY_PATH** and **PYTHONHOME** properly 
+      * and in **the correct order** is important 
+         * [Sample Script to set environment for ccmake](#ccmake_paths)
+      * when I did this the first time, ccmake asked 13 times where each of the QT5 libraies were
+         * this time all of the QT5 libraies were found
 * A simple way to see if **ccmake** will find your **intended** QT5 installation
   ** is to call **qmake -v*
 
