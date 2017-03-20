@@ -83,6 +83,20 @@ QMake version 3.0
 Using Qt version 5.7.1 in /home/mj10777/000_links/apps_local/libQt571/lib
 ```
 
+**Tips**: before calling **ccmake**
+* to insure that ccmake can find everything you need, your environment must be properly set
+   * this is especially true when you have irregular install paths
+   * setting **PATH**, **LD_LIBRARY_PATH** and **PYTHONHOME** properly and in the correct order is important 
+      * [Sample Script to set environment for ccmake](ccmake_paths)
+* A simple way to see if **ccmake** will find your **intended** QT5 installation
+  ** is to call **qmake -v*
+
+```c
+qmake -v
+QMake version 3.0
+Using Qt version 5.7.1 in /home/mj10777/000_links/apps_local/libQt571/lib
+```
+
 ***
 
 **Configuration**
@@ -204,7 +218,7 @@ At some point, no more **errors** or **warnings** will occur
 make
 ```
 
-At some point make will compleate
+At some point make will complete
 * with no errors
 
 You can the install the results with:
@@ -212,6 +226,195 @@ You can the install the results with:
 
 ```c
 make install
+```
+
+**Sample Script to set environment for ccmake**
+<a name="ccmake_paths"/>
+
+Open in terminal in the build directory
+* call with **source ccmake_paths.sh**
+
+```bash
+#/bin/bash
+#--------------------------------------
+# --> set environment and work in terminal
+# source ccmake_paths.sh
+#--------------------------------------
+# path where local applications are stored
+LINKS_PATH="/home/mj10777/000_links/apps_local";
+# System libs (will be set at the end)
+# and using other default libs (spatialite, geos, proj4 etc.)
+# libraries of localy compiled projects
+SYSTEM_LIB_PATH="/usr/local/lib:/usr/lib";
+#--------------------------------------
+# setting QGIS
+QGIS_PATH="${LINKS_PATH}/qgis_300";
+# setting QT
+QT_PATH="${LINKS_PATH}/libQt571";
+# setting GDAL
+GDAL_PATH="${LINKS_PATH}/gdal_git_master";
+# setting external libs used by gdal [LIBKML, MrSID, FileGDB, libecwj2]
+GDAL_EXTERNALS_PATH="${LINKS_PATH}/gdal_externals";
+#---------------------------------------------------------
+# -- no more changes in the script should be needed --
+#---------------------------------------------------------
+START_DIR=${PWD};
+SCRIPT_PATH="`dirname \"$0\"`";
+BASE_NAME_SCRIPT=`basename $0`;
+BASE_NAME_SCRIPT_CUT=`basename $0 | cut -d '.' -f1`;
+SET_ENVIRONMENT="";
+case ${BASE_NAME_SCRIPT_CUT} in
+ bash | source)
+ # [bash] this has been called as 'source script_name.sh'
+ # [source] 'source script_name.sh' has been called from a script-name that starts with 'source.' : source.qgis_300_gdal_git_master.sh
+ SET_ENVIRONMENT="set_environment";
+ SCRIPT_PATH=${START_DIR};
+ ;;
+esac
+#--------------------------------------
+PYTHON27_VERSION="python2.7";
+PYTHON34_VERSION="python3.4";
+PYTHON_VERSION="${PYTHON34_VERSION}";
+#--------------------------------------
+# using GDAL-git-master binaries
+GDAL_BIN_PATH="${GDAL_PATH}/bin";
+GDAL_LIB_PATH="${GDAL_PATH}/lib";
+#--------------------------------------
+# using QT  binaries
+QT_BIN_PATH="${QT_PATH}/bin";
+QT_LIB_PATH="${QT_PATH}/lib";
+#--------------------------------------
+PYTHON34_QT5_DIR="${LINKS_PATH}/libQt571";
+PYTHON34_QT5_BASE="${PYTHON34_QT5_DIR}/lib/${PYTHON34_VERSION}";
+PYTHON34_QT5_PACKAGES="${PYTHON34_QT5_BASE}:${PYTHON34_QT5_BASE}/site-packages:${PYTHON34_QT5_BASE}/dist-packages:${PYTHON34_QT5_BASE}/lib-dynload:${PYTHON34_QT5_BASE}/plat-x86_64-linux-gnu";
+#--------------------------------------
+PYTHON_HOME="${PYTHON34_QT5_DIR}";
+#---------------------------------------------------------
+# using QGIS  binaries
+QGIS_BIN_PATH="${QGIS_PATH}/bin";
+QGIS_LIB_PATH="${QGIS_PATH}/lib";
+QGIS_SHARE_PATH="${QGIS_PATH}/share/qgis";
+QGIS_PYTHON_PATH="${QGIS_SHARE_PATH}/python";
+# using GDAL-git-master binaries
+GDAL_BIN_PATH="${GDAL_PATH}/bin";
+GDAL_LIB_PATH="${GDAL_PATH}/lib";
+# using QT  binaries
+QT_BIN_PATH="${QT_PATH}/bin";
+QT_LIB_PATH="${QT_PATH}/lib";
+GDAL_PYTHON_PATH="${GDAL_LIB_PATH}/python3.4/site-packages";
+if [ ! -z "${GDAL_EXTERNALS_PATH}" ]
+then
+ # adding external libs used by gdal, so that gdal can find it
+ GDAL_LIB_PATH="${GDAL_LIB_PATH}:${GDAL_EXTERNALS_PATH}/lib";
+fi
+GDAL_SHARE_PATH="${GDAL_PATH}/share/gdal";
+QT_PYTHON_PATH="${PYTHON34_QT5_PACKAGES}";
+#---------------------------------------------------------
+# using QGIS binaries
+BIN_PATH="${QGIS_BIN_PATH}";
+# using gdal binaries
+BIN_PATH="${BIN_PATH}:${GDAL_BIN_PATH}";
+# /python
+# using QGIS python needed by QGIS  binaries
+PYTHON_PATH="${QGIS_PYTHON_PATH}";
+PYTHON_PATH="${PYTHON_PATH}:${QT_PYTHON_PATH}";
+PYTHON_PATH="${PYTHON_PATH}:${GDAL_PYTHON_PATH}";
+# /share
+# using QGIS share needed by QGIS  binaries
+SHARE_PATH="${QGIS_SHARE_PATH}";
+# using gdal share needed by QGIS  binaries
+SHARE_PATH="${SHARE_PATH}:${GDAL_SHARE_PATH}";
+# /lib
+# using QGIS libs needed by QGIS  binaries
+LIB_PATH="${QGIS_LIB_PATH}";
+# using gdal libs needed by QGIS binaries
+LIB_PATH="${LIB_PATH}:${GDAL_LIB_PATH}";
+# using QT libs needed by QGIS binaries
+LIB_PATH="${LIB_PATH}:${QT_LIB_PATH}";
+# default system libraries
+LIB_PATH="${LIB_PATH}:${SYSTEM_LIB_PATH}";
+# set export, so that the binarie will use this
+# using QGIS 2.16 libs needed by QGIS 2.16 binaries
+# PYTHON_PATH="${PYTHON_PATH}:${PYTHONPATH}";
+BIN_PATH="${BIN_PATH}:${PATH}";
+# --------------------------------------
+export LD_LIBRARY_PATH="${LIB_PATH}";
+export PYTHONPATH="${PYTHON_PATH}";
+export PYTHONHOME="${PYTHON_HOME}"
+export PATH="${BIN_PATH}";
+export GDAL_DATA="${GDAL_SHARE_PATH}";
+export QGIS_PREFIX_PATH="${QGIS_PATH}";
+#------------------------------------------------------------------------------
+RED='\033[0;31m';
+BRED='\033[1;31m'         # Red
+BOLD='\033[1m'  # \x1B[31m
+CYAN='\033[0;36m';
+BCYAN='\033[1;36m'        # Cyan
+BROWN='\033[0;33m';
+BBROWN='\033[1;33m'        # Cyan
+GREEN='\033[0;32m';
+BGREEN='\033[1;32m'       # Green
+NC='\033[0m' # No Color
+# echo -e "\033[1mThis is bold text.\033[0m"
+#------------------------------------------------------------------------------
+BENE="${GREEN}'Tutto bene!'${NC}";
+BENENO="${BRED}'No bene!'${NC}";
+HABE_FERTIG="${BOLD}Ich habe fertig.${NC}";
+MTI="${GREEN}-I->${NC}";
+MTIII="${CYAN}>I>>${NC}";
+MTII="${RED}-I>>${NC}";
+MTW="${BROWN}-W->${NC}";
+MTWW="${BROWN}-W>>${NC}";
+MTWWW="${BROWN}>W>>${NC}";
+MTE="${BRED}-E->${NC}";
+MTEE="${RED}-E>>${NC}";
+MTEEE="${RED}>E>>${NC}";
+MTH="${CYAN}-H->${NC}";
+ARROW="${CYAN}---->${NC}";
+MTD="${BROWN}>>D->${NC}";
+MESSAGE_TYPE=${MTI};
+exit_rc=0;
+#--------------------------------------
+echo -e "${BOLD}-------> ${BASE_NAME_SCRIPT_CUT}:\n${MTII} ${BOLD}share_path[${NC}${CYAN}${SHARE_PATH}${NC}${BOLD}]${NC}";
+#--------------------------------------
+# grep -i [case insensitive]
+GREP_SEARCH="'${LINKS_PATH}\|libqt\|libgdal\|libkml\|libqgis\|libspatialite\|libproj\|libgeos\|libpng\|libjpeg\|libcairo\|libpixman'";
+echo -e "${MTII} ${BOLD}------->${NC}\n";
+echo -e "${CYAN}export ${NC}${BOLD}PATH${NC}=\"${BIN_PATH}\"${NC}";
+echo -e "${GREEN}export ${NC}${BOLD}LD_LIBRARY_PATH${NC}=\"${LIB_PATH}\"${NC}";
+echo -e "${CYAN}export ${NC}${BOLD}PYTHONPATH${NC}=\"${PYTHON_PATH}\"${NC}";
+echo -e "${GREEN}export ${NC}${BOLD}PYTHONHOME${NC}=\"${PYTHONHOME}\"${NC}";
+echo -e "${CYAN}export ${NC}${BOLD}GDAL_DATA${NC}=\"${GDAL_SHARE_PATH}\"${NC}";
+echo -e "${GREEN}export ${NC}${BOLD}QGIS_PREFIX_PATH${NC}=\"${QGIS_PREFIX_PATH}\"${NC}";
+echo -e "${BRED}#  ${QGIS_BIN}${NC}\n${BOLD}ldd -v \$(which qgis) | grep -i ${GREP_SEARCH}${NC}\n";
+echo -e "${BOLD}<-------${NC}\n";
+#--------------------------------------
+if [ -z "${SET_ENVIRONMENT}" ]
+then
+ #--------------------------------------
+  MESSAGE_TEXT="${MTI} Qgis has been started with the set ${BOLD}environment${NC}\n ${MTII} the default environment settings are again active \n";
+  echo -e "${MESSAGE_TEXT}";
+ #--------------------------------------
+ exit ${exit_rc};
+ #--------------------------------------
+else
+ #---------------------------------------------------------
+ # run in a terminal with set export values
+ # called as 'source script_name.sh'
+ # - NEVER use 'exit' when called with 'source'
+ # -> terminal will close ('exit')
+ #---------------------------------------------------------
+ case ${BASE_NAME_SCRIPT_CUT} in
+  bash)
+   MESSAGE_TEXT="${MTI} The terminal ${BOLD}environment${NC} in [${GREEN}${SCRIPT_PATH}${NC}]\n ${MTII} has been set to use the above settings \n";
+  ;;
+  *)
+   BASE_NAME_SCRIPT_SUFFIX=${BASE_NAME_SCRIPT#${BASE_NAME_SCRIPT_CUT}.}
+   MESSAGE_TEXT="${MTI} The script ${BOLD}environment${NC} in [${GREEN}${SCRIPT_PATH}${NC}]\n ${MTII} has been set to use the above settings\n  ${MTWW} not set for the terminal-environment that called [${BASE_NAME_SCRIPT}]\n   ${MTIII} to set the terminal-environment directly, you must use '${BOLD}source ${NC} ${GREEN}${BASE_NAME_SCRIPT_SUFFIX}${NC}'";
+  ;;
+ esac
+ echo -e "${MESSAGE_TEXT}";
+fi
 ```
 
 ---
