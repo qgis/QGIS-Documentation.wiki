@@ -12,9 +12,9 @@
 
 ***
 
-
 [--> 'Download the lddtree.sh being used here'](#lddtree_source)
 
+[--> 'Starting QGIS3 for the first time'](#lddtree_source)
 
 [--> 'Calling lddtree.sh with QGIS3'](#lddtree_qgis)
 
@@ -24,18 +24,76 @@
 **Download the lddtree.sh being used here**
 <a name="lddtree_source"/>
 
-* [Fork of pax-utillddtree.sh](https://github.com/ncopa/lddtree)
+* [Fork of pax-util lddtree.sh](https://github.com/ncopa/lddtree)
 
 ```bash
-wget https://raw.githubusercontent.com/ncopa/lddtree/master/lddtree.sh -O lddtree.sh
+wget https://raw.githubusercontent.com/ncopa/lddtree/master/lddtree.sh
 ```
+
+Normally **ldd* is used to print shared object dependencies
+* combined with the '-v' the output is printed in a tree form 
+
+There is also a pax-utils **lddtree** which can be used.
+
+The above fork brings (for me) a better result
+* and when sent to file, retains the tree structure better
+
+***
+
+**Starting QGIS3 for the first time**
+<a name="qgis_start_first"/>
+
+As is often the case, starting a complex application
+* often fails for unknown reasons
+
+After [compiling and installing QGIS3](QGIS3-ccmake)
+* I first started QGIS3 in a terminal
+   * which ended without any warnings or errors (i.e. did not start)
+
+This is often caused by some library mixup
+* incorrect environment setting
+* or sub-library calling incorrect library's
+
+So the next step was to call QGIS3 with `valgrind` 
+* `valgrind` reported a crash with QT4 library **libQtCore.so.4**
+   * which is definitely a **no, no**
+
+So the task at hand is to find out
+* who called that library
+
+```bash
+lddtree.sh $(which qgis)
+```
+
+Here a relevant portion of the result:
+
+```c
+qgis => /home/mj10777/000_links/apps_local/qgis_300/bin/qgis (interpreter => /lib64/ld-linux-x86-64.so.2)
+  libqgis_app.so.2.99.0 => /home/mj10777/000_links/apps_local/qgis_300/lib/libqgis_app.so.2.99.0
+    libqwt.so.6 => /home/mj10777/000_links/apps_local/libQt571/lib/libqwt.so.6
+      libQt5OpenGL.so.5 => /home/mj10777/000_links/apps_local/libQt571/lib/libQt5OpenGL.so.5
+...
+  libqgis_gui.so.2.99.0 => /home/mj10777/000_links/apps_local/qgis_300/lib/libqgis_gui.so.2.99.0
+    libqca.so.2 => /usr/lib/x86_64-linux-gnu/libqca.so.2
+      libQtCore.so.4 => /usr/lib/x86_64-linux-gnu/libQtCore.so.4
+        libglib-2.0.so.0 => /lib/x86_64-linux-gnu/libglib-2.0.so.0
+  libqgis_core.so.2.99.0 => /home/mj10777/000_links/apps_local/qgis_300/lib/libqgis_core.so.2.99.0
+    libspatialindex.so.3 => /usr/local/lib/libspatialindex.so.3
+...
+```
+
+* **libqwt.so.6** is needed by QGIS3 and was found to use a **libQt5** library
+* **libqca.so.2** is needed by QGIS3 and was found to use a **libQt4** library
+   * this lead to the [Building QCA for QT 5 - Version 2.1.3](Building-QCA-for-QT-5)
+      * after-which QGIS3 started correctly
+          * until **python3** found something it did not like
 
 
 ***
 
-
 **Calling lddtree.sh with QGIS3**
 <a name="lddtree_qgis"/>
+* where QGIS3 starts correctly whithout warnings or errors
 
 Open in a terminal in which one would normally start QGIS3
 * setting environment variables as needed
