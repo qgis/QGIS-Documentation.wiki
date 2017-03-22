@@ -20,6 +20,10 @@
 
 [--> 'Calling lddtree.sh with QGIS3'](#lddtree_qgis)
 
+---
+**Note:** 
+* although this page is specifically for QGIS3 and QT5
+   * many of the methods shown here apply to other applications with complicated dependencies 
 
 ---
 
