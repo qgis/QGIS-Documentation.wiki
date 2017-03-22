@@ -15,8 +15,9 @@
    * [Building QScintilla - Version 2.10](Building-QScintilla-for-QT-5)
    * [Building PyQt5 - Version 5.8.1](Building-PyQt5-for-QT-5)
 * [Building QGIS3 with ccmake](QGIS3-ccmake)
+   * [Starting QGIS3 as seen from lddtree.sh](QGIS3-lddtree-sh)
 
 ---
-2017-03-20: Mark Johnson, Berlin Germany
+2017-03-22: Mark Johnson, Berlin Germany
 
 ---
