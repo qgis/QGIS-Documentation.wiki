@@ -25,7 +25,7 @@
 **Download the lddtree.sh being used here**
 <a name="lddtree_source"/>
 
-* [Fork of pax-utils] lddtree.sh](https://github.com/ncopa/lddtree)
+* [Fork of pax-utillddtree.sh](https://github.com/ncopa/lddtree)
 
 ```bash
 wget https://raw.githubusercontent.com/ncopa/lddtree/master/lddtree.sh -O lddtree.sh
