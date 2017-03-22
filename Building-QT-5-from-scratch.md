@@ -1,4 +1,4 @@
-Building QT 5 - Version 5.7.1
+# Building QT 5 - Version 5.7.1
 [<-- Main 'Table of content'](Home#table_of_content)
  
 [<-- 'Building of QGIS 3.* versions'](Building-QGIS-3#topics)
