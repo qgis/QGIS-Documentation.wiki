@@ -14,7 +14,9 @@
 
 [--> 'Download the lddtree.sh being used here'](#lddtree_source)
 
-[--> 'Starting QGIS3 for the first time'](#lddtree_source)
+[--> 'Starting QGIS3 for the first time'](#qgis_start_first)
+
+[--> 'Reported problem PyQt5 fails'](#pyqt5_fails)
 
 [--> 'Calling lddtree.sh with QGIS3'](#lddtree_qgis)
 
@@ -88,6 +90,24 @@ qgis => /home/mj10777/000_links/apps_local/qgis_300/bin/qgis (interpreter => /li
       * after-which QGIS3 started correctly
           * until **python3** found something it did not like
 
+***
+
+**Reported problem PyQt5 fails**
+<a name="pyqt5_fails"/>
+
+```c
+On Ubuntu 17.04, which is based on Qt5.7.1, output from
+`./output/bin/qgis`
+
+`Couldn't load PyQt.
+Python support will be disabled. (a really big deal)
+
+Traceback (most recent call last):
+   File "", line 1, in
+ImportError: /usr/lib/x86_64-linux-gnu/libQt5Core.so.5: version `Qt_5.8'
+not found (required by
+/usr/local/lib/python3.5/dist-packages/PyQt5/QtCore.so)`
+```
 
 ***
 
