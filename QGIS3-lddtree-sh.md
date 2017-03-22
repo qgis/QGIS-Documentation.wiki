@@ -1,3 +1,4 @@
+# Starting QGIS3 as seen from lddtree.sh
 [<-- Main 'Table of content'](Home#table_of_content)
  
 [<-- 'Building of QGIS 3.* versions'](Building-QGIS-3#topics)
@@ -19,8 +20,6 @@
 
 
 ---
-
-**Starting QGIS3 as seen from lddtree.sh**
 
 **Download the lddtree.sh being used here**
 <a name="lddtree_source"/>
