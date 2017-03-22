@@ -109,6 +109,61 @@ not found (required by
 /usr/local/lib/python3.5/dist-packages/PyQt5/QtCore.so)`
 ```
 
+**Note:**
+* I attempted to use **Python-3.5.3rc1**, failing with some sort of `async` error
+   * having no idea what the cause was, I installed **Python-3.4.6** instead
+       * to the same directory where QT 5.7.1 was installed
+
+So for me the **QtCore.so** is found in:
+```c
+/home/mj10777/000_links/apps_local/libQt571/lib/python3.4/site-packages/PyQt5/QtCore.so
+```
+
+```bash
+lddtree.sh /home/mj10777/000_links/apps_local/libQt571/lib/python3.4/site-packages/PyQt5/QtCore.so
+```
+
+The returned result is:
+```bash
+QtCore.so => /home/mj10777/000_links/apps_local/libQt571/lib/python3.4/site-packages/PyQt5/QtCore.so (interpreter => none)
+  libQt5Core.so.5 => /home/mj10777/000_links/apps_local/libQt571/lib/libQt5Core.so.5
+    libpthread.so.0 => /lib/x86_64-linux-gnu/libpthread.so.0
+    libz.so.1 => /usr/local/lib/libz.so.1
+    libicui18n.so.52 => /usr/lib/x86_64-linux-gnu/libicui18n.so.52
+    libicuuc.so.52 => /usr/lib/x86_64-linux-gnu/libicuuc.so.52
+      libicudata.so.52 => /usr/lib/x86_64-linux-gnu/libicudata.so.52
+    libdl.so.2 => /lib/x86_64-linux-gnu/libdl.so.2
+    libglib-2.0.so.0 => /lib/x86_64-linux-gnu/libglib-2.0.so.0
+      libpcre.so.3 => /lib/x86_64-linux-gnu/libpcre.so.3
+    librt.so.1 => /lib/x86_64-linux-gnu/librt.so.1
+    libm.so.6 => /lib/x86_64-linux-gnu/libm.so.6
+    libgcc_s.so.1 => /lib/x86_64-linux-gnu/libgcc_s.so.1
+    ld-linux-x86-64.so.2 => /lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+  libstdc++.so.6 => /usr/lib/x86_64-linux-gnu/libstdc++.so.6
+  libc.so.6 => /lib/x86_64-linux-gnu/libc.so.6
+```
+
+This shows that **QtCore.so** uses the same **libQt5Core.so.5*, in the same directory
+* as QGIS3 does when started (see below)
+
+Here I would suggest that you check if this is the same for you
+* using the same QT 5 files (in the same directory) as QGIS3 does
+
+**Note:** I am not a python expert, so my suggestions in python matters may be faulty.
+
+The **PyQt5/QtCore.so** is a library that defines an function-interface between
+* **Python-3.4.6** and QtCore 5.7.1
+
+If the **PyQt5/QtCore.so** was created from a different version of QT5 that is being used when called
+* that **could** be a cause of your problem
+
+Calling **lddtree.sh** against both
+* QGIS3
+* PyQt5/QtCore.so (with full path)
+
+and checking if they both use the same libQt5Core.so.5 (or not)
+* could help you resolve this problem
+
 ***
 
 **Calling lddtree.sh with QGIS3**
