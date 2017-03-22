@@ -172,7 +172,7 @@ and checking if they both use the same libQt5Core.so.5 (or not)
 
 Open in a terminal in which one would normally start QGIS3
 * setting environment variables as needed
-   * **PATH**, **LD_LIBRARY_PATH** and **PYTHONHOME**
+   * [**PATH**, **LD_LIBRARY_PATH** and **PYTHONHOME**](QGIS3-ccmake#ccmake_paths)
 
 **Note:** The original indentation of 4 spaces has been reduced to 2 for this page. 
 
