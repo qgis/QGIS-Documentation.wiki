@@ -47,8 +47,8 @@ Open in a terminal in which one would normally start QGIS3
 lddtree.sh $(which qgis)
 ```
 
-```diff
-qgis => /home/mj10777/000_links/apps_local/qgis_300/bin/qgis (interpreter => /lib64/ld-linux-x86-64.so.2)
+```markdown
+**qgis** => /home/mj10777/000_links/apps_local/qgis_300/bin/qgis (interpreter => /lib64/ld-linux-x86-64.so.2)
   libqgis_app.so.2.99.0 => /home/mj10777/000_links/apps_local/qgis_300/lib/libqgis_app.so.2.99.0
     libqwt.so.6 => /home/mj10777/000_links/apps_local/libQt571/lib/libqwt.so.6
       libQt5OpenGL.so.5 => /home/mj10777/000_links/apps_local/libQt571/lib/libQt5OpenGL.so.5
