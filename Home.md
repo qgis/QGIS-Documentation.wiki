@@ -6,6 +6,7 @@ If you're planning to contribute to the docs - either by updating/editing the En
 <a name="table_of_content"/>
 
 * [Hackfest](Hackfest)
+* [3D Tiles](3DTiles)
 
 ## Current tasks
 <a name="current_tasks"/>
