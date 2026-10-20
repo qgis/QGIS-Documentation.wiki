@@ -1,4 +1,4 @@
-As discussed during the Contributor Meeting 2026, @koebi created [text](https://github.com/qgis/QGIS-Documentation/issues/11315) that serves as an overview of all Sections of the [Training Manual](https://docs.qgis.org/3.44/en/docs/training_manual/) and their status. For easier contribution and editing we are removing this from "issues" to wiki page.
+As discussed during the Contributor Meeting 2026, @koebi created [issue report](https://github.com/qgis/QGIS-Documentation/issues/11315) that serves as an overview of all Sections of the [Training Manual](https://docs.qgis.org/3.44/en/docs/training_manual/) and their status. For easier contribution and editing we are removing this from "issues" to wiki page.
 
 ## Goal and Wiki Usage
 
