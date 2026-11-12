@@ -5,7 +5,7 @@ As discussed during the Contributor Meeting 2026, @koebi created [issue report](
 The **Goal** is to go over every entry in the Training Manual and check what its status is.
 Anyone who wants to help with this may directly edit this wiki page, please check sections/lessons you worked on and follow instructions bellow:
 
-**Who** contains the username of the user that checked the article
+**Who** contains the username of the user that checked the article. Multiple users can review the same subsection. Each reviewer may add their own observations in the Comment column.
 
 The **Status** should be one of:
 * ✔️ - Useful content that is correct and should be kept
