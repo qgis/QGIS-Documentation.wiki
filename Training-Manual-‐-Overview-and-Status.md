@@ -27,17 +27,17 @@ Any **comment** may give more context to what should happen.
 ### 2. Creating and Exploring a Basic Map
 | Subsection/Lesson                 | Who | Status | Comment |
 |-----------------------------------|-----|--------|---------|
-| 2.1. An Overview of the Interface |     |        |         |
-| 2.2. Adding your first layers     |     |        |         |
-| 2.3. Navigating the Map Canvas    |     |        |         |
-| 2.4. Symbology                    |     |        |         |
+| 2.1. An Overview of the Interface |Selma|WIP     |         |
+| 2.2. Adding your first layers     |Selma|WIP     |         |
+| 2.3. Navigating the Map Canvas    |Selma|WIP     |         |
+| 2.4. Symbology                    |Selma|WIP     |         |
 
 ### 3. Classifying Vector Data
 | Subsection/Lesson          | Who | Status | Comment |
 |----------------------------|-----|--------|---------|
-| 3.1. Vector Attribute Data |     |        |         |
-| 3.2. Labels                |     |        |         |
-| 3.3. Classification        |     |        |         |
+| 3.1. Vector Attribute Data |Selma|WIP     |         |
+| 3.2. Labels                |Selma|WIP     |         |
+| 3.3. Classification        |Selma|WIP     |         |
 
 ### 4. Laying out the Maps
 | Subsection/Lesson                    | Who | Status | Comment |
