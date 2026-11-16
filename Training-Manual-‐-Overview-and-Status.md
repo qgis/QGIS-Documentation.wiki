@@ -186,18 +186,18 @@ Any **comment** may give more context to what should happen.
 | 18.34. Predicting landslides                         |     |        |         |
 
 ### 19. Appendix: Contributing To This Manual
-| Subsection/Lesson                   | Who | Status | Comment |
-|-------------------------------------|-----|--------|---------|
-| 19.1. Downloading Resources         |     |        |         |
-| 19.2. Manual Format                 |     |        |         |
-| 19.3. Adding a Module               |     |        |         |
-| 19.4. Adding a Lesson               |     |        |         |
-| 19.5. Adding a Section              |     |        |         |
-| 19.6. Add a Conclusion              |     |        |         |
-| 19.7. Add a Further Reading Section |     |        |         |
-| 19.8. Add a What’s Next Section     |     |        |         |
-| 19.9. Using Markup                  |     |        |         |
-| 19.10. Thank You!                   |     |        |         |
+| Subsection/Lesson                   | Who         | Status | Comment |
+|-------------------------------------|-------------|--------|---------|
+| 19.1. Downloading Resources         | @hefniraera |   ✔️   |         |
+| 19.2. Manual Format                 | @hefniraera |   ✔️   |         |
+| 19.3. Adding a Module               | @hefniraera |   ✔️   |         |
+| 19.4. Adding a Lesson               | @hefniraera |   ✔️   |         |
+| 19.5. Adding a Section              | @hefniraera |   ✔️   |         |
+| 19.6. Add a Conclusion              | @hefniraera |   ✔️   |         |
+| 19.7. Add a Further Reading Section | @hefniraera |   ✔️   |         |
+| 19.8. Add a What’s Next Section     | @hefniraera |   ✔️   |         |
+| 19.9. Using Markup                  | @hefniraera |   ✔️   |         |
+| 19.10. Thank You!                   | @hefniraera |   ✔️   |         |
 
 ### 20. Preparing Exercise Data
 | Subsection/Lesson                   | Who | Status | Comment |
