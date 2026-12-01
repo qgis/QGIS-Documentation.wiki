@@ -150,7 +150,7 @@ Any **comment** may give more context to what should happen.
 ### 18. The QGIS processing guide
 | Subsection/Lesson                                    | Who | Status | Comment |
 |------------------------------------------------------|-----|--------|---------|
-| 18.1. Introduction                                   |     |        |         |
+| 18.1. Introduction                                   | @hefniraera |    |   ✔️   |         |
 | 18.2. An important warning before starting           |     |        |         |
 | 18.3. Setting-up the processing framework            |     |        |         |
 | 18.4. Running our first algorithm. The toolbox       |     |        |         |
