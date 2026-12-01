@@ -154,9 +154,9 @@ Any **comment** may give more context to what should happen.
 | 18.2. An important warning before starting           | @hefniraera    |   🧰    | Ordinary kriging is not relevant anymore, might need native tool as replacement. Tried opening [PR](https://github.com/qgis/QGIS-Documentation/pull/11384). Comments are welcome.     |
 | 18.3. Setting-up the processing framework            | @hefniraera    |    ⚙️    | Screenshots are outdated. Tried opening [PR](https://github.com/qgis/QGIS-Documentation/pull/11384). Comments are welcome.        |
 | 18.4. Running our first algorithm. The toolbox       | @hefniraera |   ⚙️     | Title might need change. Screenshots are outdated. Pop up warning message does not exist anymore. Worth updating polygons visual? (no strong opinion). Tried opening [PR](https://github.com/qgis/QGIS-Documentation/pull/11384). Comments are welcome.        |
-| 18.5. More algorithms and data types                 |     |    ⚙️❌   |    SEXTANTE dialog is superseded by Processing. Steps to input parameters in Create Grid algorithm are not relevant.  Screenshots are all outdated.  |
-| 18.6. CRSs. Reprojecting                             |     |   ⚙️     |         |
-| 18.7. Selection                                      |     |   ⚙️     |         |
+| 18.5. More algorithms and data types                 |  @hefniraera   |    ⚙️❌   |    SEXTANTE dialog is superseded by Processing. Steps to input parameters in Create Grid algorithm are not relevant.  Screenshots are all outdated.  |
+| 18.6. CRSs. Reprojecting                             | @hefniraera    |   ⚙️     |         |
+| 18.7. Selection                                      | @hefniraera    |   ⚙️     |         |
 | 18.8. Running an external algorithm                  |     |        |         |
 | 18.9. The processing log                             |     |        |         |
 | 18.10. The raster calculator. No-data values         |     |        |         |
