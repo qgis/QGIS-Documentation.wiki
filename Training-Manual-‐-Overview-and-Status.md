@@ -11,7 +11,7 @@ The **Status** should be one of:
 * ✔️ - Useful content that is correct and should be kept
 * ⚙️ - Useful content that is outdated and needs work
 * 🧰 - Useful content that needs to be updated to use native tools
-* ❌ - Content that should be removed, e.g. since it has outlived its usefulness, is superseded, is not revelant anymore, …
+* ❌ - Content that should be removed, e.g. since it has outlived its usefulness, is superseded, is not relevant anymore, …
 * ↪️ - Content that should be moved somewhere
 
 Any **comment** may give more context to what should happen.
@@ -151,9 +151,9 @@ Any **comment** may give more context to what should happen.
 | Subsection/Lesson                                    | Who | Status | Comment |
 |------------------------------------------------------|-----|--------|---------|
 | 18.1. Introduction                                   | @hefniraera    |   ✔️   |         |
-| 18.2. An important warning before starting           |     |        |         |
-| 18.3. Setting-up the processing framework            |     |        |         |
-| 18.4. Running our first algorithm. The toolbox       |     |        |         |
+| 18.2. An important warning before starting           | @hefniraera    |   🧰    | Ordinary kriging is not relevant anymore, might need native tool as replacement. Tried opening [PR](https://github.com/qgis/QGIS-Documentation/pull/11384). Comments are welcome.     |
+| 18.3. Setting-up the processing framework            | @hefniraera    |    ⚙️    | Screenshots are outdated. Tried opening [PR](https://github.com/qgis/QGIS-Documentation/pull/11384). Comments are welcome.        |
+| 18.4. Running our first algorithm. The toolbox       | @hefniraera |   ⚙️     | Title might need change. Screenshots are outdated. Pop up warning message does not exist anymore. Worth updating polygons visual? (no strong opinion). Tried opening [PR](https://github.com/qgis/QGIS-Documentation/pull/11384). Comments are welcome.        |
 | 18.5. More algorithms and data types                 |     |        |         |
 | 18.6. CRSs. Reprojecting                             |     |        |         |
 | 18.7. Selection                                      |     |        |         |
